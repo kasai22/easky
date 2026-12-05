@@ -1,0 +1,119 @@
+{
+  "manifestVersion": 3,
+  "name": "eaSKy Technology Studio",
+  "namespace": "SK",
+  "files": [
+    "components/Accordion/README.md",
+    "components/AttributionBadge/README.md",
+    "components/Button/README.md",
+    "components/Checkbox/README.md",
+    "components/CtaBand/README.md",
+    "components/Field/README.md",
+    "components/FormAlert/README.md",
+    "components/MetricCard/README.md",
+    "components/ProcessFlow/README.md",
+    "components/ProjectCard/README.md",
+    "components/SectionHeader/README.md",
+    "components/ServiceCard/README.md",
+    "components/SiteHeader/README.md",
+    "components/Tag/README.md",
+    "components/TextLink/README.md",
+    "components/bundle.css",
+    "components/bundle.js",
+    "components/index.d.ts",
+    "tokens.css"
+  ],
+  "libraries": [
+    {
+      "name": "react",
+      "version": "18",
+      "global": "React"
+    },
+    {
+      "name": "react-dom",
+      "version": "18",
+      "global": "ReactDOM"
+    }
+  ],
+  "components": [
+    {
+      "name": "Button",
+      "group": "Actions",
+      "summary": "The single action control: primary (signal fill, on-signal text) for the one action a view exists for, secondary (outlined in line-strong) for the alternative."
+    },
+    {
+      "name": "TextLink",
+      "group": "Actions",
+      "summary": "Text-weight navigation: inline links in copy, standalone “Read case study” links, and external “Visit live site” links."
+    },
+    {
+      "name": "Tag",
+      "group": "Labels",
+      "summary": "A short mono label for project type, technology or scope."
+    },
+    {
+      "name": "AttributionBadge",
+      "group": "Labels",
+      "summary": "The mandatory relationship label on every project (FR-006): was this an independent build, client work, or work done inside an employer/team?"
+    },
+    {
+      "name": "SiteHeader",
+      "group": "Navigation",
+      "summary": "Global header (FR-001): plain-type wordmark with descriptor, four primary routes, the Start a Project CTA; collapses to a menu button + disclosure panel below…"
+    },
+    {
+      "name": "SectionHeader",
+      "group": "Content",
+      "summary": "The editorial opener for every page section: mono eyebrow (eyebrow style, uppercase), title (h2), optional lead (lead, ink-muted, ≤60ch)."
+    },
+    {
+      "name": "ServiceCard",
+      "group": "Cards",
+      "summary": "One of the two service pillars (Web Design, Web Development) on Home and Services."
+    },
+    {
+      "name": "ProjectCard",
+      "group": "Cards",
+      "summary": "A portfolio entry on /work, Home and “Related work” (FR-004)."
+    },
+    {
+      "name": "ProcessFlow",
+      "group": "Diagrams",
+      "summary": "The five-stage delivery machine (Discover → Define → Design → Build → Validate) and the base primitive for every sequence diagram: node, connector, label."
+    },
+    {
+      "name": "MetricCard",
+      "group": "Cards",
+      "summary": "One verified figure in a case study's evidence dashboard: value (metric, mono), label, one line of context, and where the number came from."
+    },
+    {
+      "name": "Accordion",
+      "group": "Content",
+      "summary": "FAQ disclosure list (FR-012)."
+    },
+    {
+      "name": "Field",
+      "group": "Forms",
+      "summary": "Labelled form control for the enquiry form: text, email, URL (input), textarea and select share one anatomy — label → hint → control → error."
+    },
+    {
+      "name": "Checkbox",
+      "group": "Forms",
+      "summary": "Single checkbox with a full-sentence label — used for privacy consent (FR-011, required) and optional opt-ins."
+    },
+    {
+      "name": "FormAlert",
+      "group": "Forms",
+      "summary": "Form-level outcome message for the contact-form states in PRD §8.1: success, delivery failure, rate limited and the validation summary."
+    },
+    {
+      "name": "CtaBand",
+      "group": "Content",
+      "summary": "The closing conversion block on every major page (FR-002), rendered as a Dark section (data-theme=\"dark\" — graphite surface, light ink, lightened signal with d…"
+    },
+    {
+      "name": "Icon"
+    }
+  ],
+  "assetGroups": []
+}

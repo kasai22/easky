@@ -1,0 +1,245 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------ */
+/* Design tokens                                                       */
+/* ------------------------------------------------------------------ */
+@theme {
+  /* eaSKy Technology Studio brand palette (mirrored in src/config/brand.ts).
+     Navy is the foundation; Brand Blue is reserved for CTAs, links,
+     interactive states and key accents. */
+  --color-brand-navy: #071a33;
+  --color-brand-blue: #155eef;
+  --color-brand-blue-2: #315db5;
+  --color-brand-slate: #687587;
+
+  /* Semantic tokens used by components */
+  --color-canvas: #f7f9fc; /* Light Background */
+  --color-ink: #071a33; /* Primary Navy — 16.5:1 on canvas */
+  --color-ink-soft: #1b2b44;
+  --color-night: #071a33; /* Primary Navy — dark sections */
+  --color-night-2: #0e2547;
+  --color-night-line: #1e3354;
+  --color-accent: #155eef; /* Brand Blue — 5.1:1 on canvas, white text 5.4:1 */
+  --color-accent-deep: #315db5; /* Secondary Blue — hover/pressed */
+  --color-accent-2: #8aaeff; /* Blue for text/accents on navy — 7.9:1 */
+  --color-tint: #eaf1fe;
+  --color-line: #e2e7ef;
+  --color-line-strong: #cfd6e1;
+  --color-muted: #5f6c7e; /* Slate for small text — 5.1:1 on canvas (brand slate #687587 is 4.4:1) */
+  --color-muted-dark: #9aa4b8;
+  --color-success: #12805c;
+  --color-danger: #c4320a;
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
+
+  --text-display: clamp(2.6rem, 1.4rem + 5vw, 5.75rem);
+  --text-display--line-height: 1.02;
+  --text-display--letter-spacing: -0.035em;
+  --text-h1: clamp(2.25rem, 1.5rem + 3vw, 4rem);
+  --text-h1--line-height: 1.05;
+  --text-h1--letter-spacing: -0.03em;
+  --text-h2: clamp(1.85rem, 1.35rem + 2vw, 3rem);
+  --text-h2--line-height: 1.1;
+  --text-h2--letter-spacing: -0.025em;
+  --text-h3: clamp(1.25rem, 1.1rem + 0.6vw, 1.6rem);
+  --text-h3--line-height: 1.25;
+  --text-h3--letter-spacing: -0.015em;
+  --text-lead: clamp(1.075rem, 1rem + 0.35vw, 1.3rem);
+  --text-lead--line-height: 1.6;
+
+  --radius-card: 14px;
+  --radius-frame: 10px;
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --animate-flow: flow 2.4s linear infinite;
+  --animate-pulse-soft: pulse-soft 3s ease-in-out infinite;
+  --animate-float: float 7s ease-in-out infinite;
+
+  @keyframes flow {
+    to {
+      stroke-dashoffset: -24;
+    }
+  }
+  @keyframes pulse-soft {
+    0%,
+    100% {
+      opacity: 0.55;
+      transform: scale(1);
+    }
+    50% {
+      opacity: 1;
+      transform: scale(1.08);
+    }
+  }
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-6px);
+    }
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Base                                                                */
+/* ------------------------------------------------------------------ */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 6rem;
+  }
+
+  body {
+    background: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-feature-settings: "ss01", "cv11";
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: var(--color-accent);
+    color: white;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  .on-dark :focus-visible {
+    outline-color: var(--color-accent-2);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Utilities                                                           */
+/* ------------------------------------------------------------------ */
+@utility container-x {
+  width: 100%;
+  max-width: 1320px;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 2.5rem);
+}
+
+@utility eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+@utility grid-lines {
+  background-image:
+    linear-gradient(to right, rgb(7 26 51 / 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(7 26 51 / 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+@utility grid-lines-dark {
+  background-image:
+    linear-gradient(to right, rgb(255 255 255 / 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(255 255 255 / 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+@utility dot-grid {
+  background-image: radial-gradient(rgb(7 26 51 / 0.12) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+@utility dot-grid-dark {
+  background-image: radial-gradient(rgb(255 255 255 / 0.1) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+@utility flow-line {
+  stroke-dasharray: 4 8;
+  animation: var(--animate-flow);
+}
+
+/* ------------------------------------------------------------------ */
+/* Scroll reveal — content is only hidden once JS is confirmed and     */
+/* the visitor has not asked for reduced motion.                       */
+/* ------------------------------------------------------------------ */
+@media (prefers-reduced-motion: no-preference) {
+  html.js [data-reveal] {
+    opacity: 0;
+    transform: translateY(18px);
+    transition:
+      opacity 0.7s var(--ease-out-soft),
+      transform 0.7s var(--ease-out-soft);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+  html.js [data-reveal].is-visible {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Prose for legal and long-form pages */
+.prose-sk {
+  color: var(--color-ink-soft);
+  line-height: 1.75;
+}
+.prose-sk h2 {
+  font-size: 1.5rem;
+  line-height: 1.25;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  margin-top: 2.75rem;
+  margin-bottom: 0.75rem;
+  color: var(--color-ink);
+}
+.prose-sk h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-top: 1.75rem;
+  margin-bottom: 0.5rem;
+  color: var(--color-ink);
+}
+.prose-sk p,
+.prose-sk ul {
+  margin-bottom: 1rem;
+}
+.prose-sk ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+}
+.prose-sk li {
+  margin-bottom: 0.35rem;
+}
+.prose-sk a {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

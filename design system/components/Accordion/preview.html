@@ -1,0 +1,16 @@
+<!-- @dsCard group="Content" height=420 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Accordion — preview</title></head>
+<body>
+<div id="root"></div>
+<script>
+  var S = window.SK, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', { className: 'sk-pad' }, h(S.Accordion, { defaultOpen: 0, items: [
+    { question: 'Do you design and develop websites?', answer: 'Yes. Design and development can be one combined engagement or scoped separately, depending on what you already have.' },
+    { question: 'Can I update the website myself?', answer: 'Yes. Where it fits the project, a CMS lets your team edit pages without changing code, and handover includes a walkthrough.' },
+    { question: 'How long does a website project take?', answer: 'It depends on page count, content readiness, integrations and review speed. You get a timeline in the proposal after discovery.' },
+    { question: 'How much does a website cost?', answer: 'Pricing depends on scope. Share your requirements and you will receive an estimate.' }] })));
+</script>
+</body>
+</html>

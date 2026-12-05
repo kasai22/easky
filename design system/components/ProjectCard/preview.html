@@ -1,0 +1,17 @@
+<!-- @dsCard group="Cards" height=520 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>ProjectCard — preview</title></head>
+<body>
+<div id="root"></div>
+<script>
+  var S = window.SK, h = React.createElement;
+  function Cover(t) {
+    return h('div', { style: { height: '100%', display: 'grid', placeItems: 'center', color: 'var(--signal-text)' } }, h('span', { className: 'sk-meta', style: { color: 'var(--signal-text)' } }, t));
+  }
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', { className: 'sk-pad sk-grid-2' },
+    h(S.ProjectCard, { title: 'GITAM Marketplace', type: 'Web platform', href: '#', relationship: 'independent', summary: 'An independent website and web-platform build, from structure to deployment.', cover: Cover('16:10 project screenshot'), liveUrl: 'https://example.com' }),
+    h(S.ProjectCard, { title: 'Kudra', type: 'Enterprise UX', href: '#', relationship: 'employer', relationshipLabel: 'Product Owner / UX Designer at ONDL', summary: 'Workflow depth for an enterprise product — shown as UX evidence, not an eaSKy Technology Studio build.', cover: Cover('16:10 project screenshot') })));
+</script>
+</body>
+</html>

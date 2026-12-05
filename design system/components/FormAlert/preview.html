@@ -1,0 +1,16 @@
+<!-- @dsCard group="Forms" height=420 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>FormAlert — preview</title></head>
+<body>
+<div id="root"></div>
+<script>
+  var S = window.SK, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', { className: 'sk-pad sk-stack' },
+    h(S.FormAlert, { tone: 'success', title: 'Thanks — your enquiry is in.' }, 'You will hear back within one business day. A copy has been sent to your email.'),
+    h(S.FormAlert, { tone: 'error', title: 'Your enquiry was not sent.' }, 'Something went wrong on our side. Try again, or email ', h('a', { href: '#' }, '[business email]'), ' directly.'),
+    h(S.FormAlert, { tone: 'info', title: 'Too many attempts in a short time.' }, 'Wait a minute, then submit again. Your answers are still filled in.'),
+    h(S.FormAlert, { tone: 'error', title: 'Check 2 fields' }, h('a', { href: '#' }, 'Work email'), ' · ', h('a', { href: '#' }, 'Privacy consent'))));
+</script>
+</body>
+</html>

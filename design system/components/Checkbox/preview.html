@@ -1,0 +1,14 @@
+<!-- @dsCard group="Forms" height=170 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Checkbox — preview</title></head>
+<body>
+<div id="root"></div>
+<script>
+  var S = window.SK, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', { className: 'sk-pad sk-stack' },
+    h(S.Checkbox, { name: 'consent', required: true, defaultChecked: true }, 'I agree to eaSKy Technology Studio storing these details to respond to my enquiry, as described in the ', h('a', { href: '#' }, 'privacy policy'), '.'),
+    h(S.Checkbox, { name: 'consent2', required: true, error: 'Tick this box so we can reply to your enquiry.' }, 'I agree to the ', h('a', { href: '#' }, 'privacy policy'), '.')));
+</script>
+</body>
+</html>

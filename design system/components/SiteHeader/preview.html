@@ -1,0 +1,15 @@
+<!-- @dsCard group="Navigation" height=420 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>SiteHeader — preview</title></head>
+<body>
+<div id="root"></div>
+<script>
+  var S = window.SK, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', { className: 'sk-stack', style: { gap: '24px', paddingBottom: '16px' } },
+    h(S.SiteHeader, { current: 'Work' }),
+    h('div', { style: { maxWidth: '390px', border: '1px solid var(--line)', borderRadius: 'var(--radius-lg)', overflow: 'hidden', marginLeft: '24px' } },
+      h(S.SiteHeader, { compact: true, defaultOpen: true, current: 'Services' }))));
+</script>
+</body>
+</html>

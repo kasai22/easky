@@ -1,0 +1,14 @@
+<!-- @dsCard group="Cards" height=520 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>ServiceCard — preview</title></head>
+<body>
+<div id="root"></div>
+<script>
+  var S = window.SK, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', { className: 'sk-pad sk-grid-2' },
+    h(S.ServiceCard, { index: '01', title: 'Web Design', href: '#', tag: 'Strategy → UI', summary: 'Web design shaped around your business, your audience and the action you want people to take.', deliverables: ['Discovery summary and sitemap', 'Wireframes and page hierarchy', 'UI design with responsive states', 'Design tokens, components and prototype'], linkLabel: 'Explore Web Design' }),
+    h(S.ServiceCard, { index: '02', title: 'Web Development', href: '#', tag: 'Build → Launch', summary: 'A considered design deserves a reliable build — responsive, maintainable and ready to update.', deliverables: ['Responsive frontend and reusable components', 'Content / CMS setup and form workflow', 'Agreed integrations and technical SEO', 'QA, deployment and handover'], linkLabel: 'Explore Web Development' })));
+</script>
+</body>
+</html>

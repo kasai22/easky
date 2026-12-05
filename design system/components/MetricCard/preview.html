@@ -1,0 +1,14 @@
+<!-- @dsCard group="Cards" height=300 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>MetricCard — preview</title></head>
+<body>
+<div id="root"></div>
+<script>
+  var S = window.SK, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', { className: 'sk-pad sk-grid-2', style: { gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))' } },
+    h(S.MetricCard, { value: '2.1s', label: 'Largest Contentful Paint', context: 'Mobile, 75th percentile, after rebuild.', source: 'Sample — replace with verified field data' }),
+    h(S.MetricCard, { value: '12', label: 'Service pages restructured', context: 'Merged from 31 overlapping pages.', source: 'Sample — replace with project record' })));
+</script>
+</body>
+</html>

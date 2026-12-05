@@ -1,0 +1,156 @@
+/* eaSKy Technology Studio — generated from tokens.json */
+:root, [data-theme="light"] {
+  --surface: #f7f9fc; /* Page background (Light Background #F7F9FC). Dark theme: Primary Navy #071A33 — dark sections and CTA band. */
+  --surface-raised: #ffffff; /* Cards, form fields, diagram nodes, header on scroll. Dark theme: Deep surface. */
+  --surface-tint: #eaf1fe; /* Soft blue: callouts, selected filter, active process node, hover fill on quiet controls. `ink-muted` on it is 4.7:1 (light). */
+  --ink: #071a33; /* Primary text and headings on `surface`, `surface-raised` and `surface-tint` — 12.4:1 or better in both themes. */
+  --ink-muted: #5f6c7e; /* Secondary copy, metadata, captions on `surface` and `surface-raised` (light 5.1:1 / 5.3:1; dark 7.1:1 / 6.2:1); 4.7:1 on `surface-tint` in light. */
+  --line: #d9e0e6; /* Hairline dividers, card boundaries, table rules. Decorative only — never the sole boundary of a control. */
+  --line-strong: #7a8794; /* Input, checkbox and secondary-button borders — 3:1+ on `surface` and `surface-raised` in both themes (light 3.5 / 3.7; dark 3.8 / 3.3). Also diagram connector lines. */
+  --signal: #155eef; /* Brand Blue #155EEF: primary button fill, key diagram nodes, focus ring, active indicators. 5.1:1 on `surface` in light, so it also works as text. */
+  --signal-hover: #315db5; /* Secondary Blue #315DB5: hover/pressed fill of `signal` surfaces. */
+  --on-signal: #ffffff; /* Text and icons on `signal` / `signal-hover` fills (light 5.4:1 / 6.2:1, dark 8.0:1 / 9.8:1). Never hard-code white. */
+  --signal-text: #155eef; /* Links and small signal-coloured text on `surface`, `surface-raised`, `surface-tint` (light 4.8–5.4:1; dark 7.0:1 on tint). */
+  --success: #1d7348; /* Form success text/icon on `surface`, `surface-raised`, `success-soft` (5.2:1+). Always paired with a check icon and a word. */
+  --success-soft: #e8f4ec; /* Background of the submission-success alert. */
+  --danger: #b4232a; /* Field errors, delivery-failure alert, invalid border, on `surface`, `surface-raised`, `danger-soft` (5.7:1+). Always paired with an alert icon and message text. */
+  --danger-soft: #fdecea; /* Background of the error / delivery-failure alert. */
+  --shadow-hover: 0 1px 2px rgba(7,26,51,0.06), 0 12px 32px -12px rgba(7,26,51,0.18); /* Card hover/focus-within only. Resting cards use `line` borders, no shadow. */
+  --focus-ring: 0 0 0 2px #f7f9fc, 0 0 0 4px #155eef; /* Keyboard focus on every interactive element: 2px surface gap + 2px `signal` ring (3:1+ on all surfaces). */
+}
+[data-theme="dark"] {
+  --surface: #071a33;
+  --surface-raised: #0e2547;
+  --surface-tint: #16305a;
+  --ink: #f7f9fc;
+  --ink-muted: #9ba7b2;
+  --line: #1e3354;
+  --line-strong: #677788;
+  --signal: #8aaeff;
+  --signal-hover: #a9c2ff;
+  --on-signal: #071a33;
+  --signal-text: #a9bdf7;
+  --success: #5bc28d;
+  --success-soft: #15301f;
+  --danger: #f2877d;
+  --danger-soft: #3a1d1c;
+  --shadow-hover: 0 1px 2px rgba(0,0,0,0.4), 0 12px 32px -12px rgba(0,0,0,0.6);
+  --focus-ring: 0 0 0 2px #071a33, 0 0 0 4px #8aaeff;
+}
+:root {
+  --space-1: 4px; /* Icon-to-label gap, tag inner padding (vertical). */
+  --space-2: 8px; /* Tight stacks: label → input, meta rows, tag gaps. */
+  --space-3: 12px; /* Button vertical padding (lg), list item gaps. */
+  --space-4: 16px; /* Field padding, gaps inside cards, mobile page gutter. */
+  --space-5: 24px; /* Card padding, grid gutter, desktop page gutter. */
+  --space-6: 32px; /* Card padding (large), heading → content. */
+  --space-7: 48px; /* Between component groups within a section. */
+  --space-8: 64px; /* Section padding, mobile. */
+  --space-9: 96px; /* Section padding, tablet. */
+  --space-10: 128px; /* Section padding, desktop; hero top. */
+  --radius-sm: 4px; /* Tags, attribution badges, checkboxes, inline code. */
+  --radius-md: 8px; /* Buttons, inputs, alerts, process nodes, FAQ rows. */
+  --radius-lg: 12px; /* Cards, project covers, diagram panels, CTA band. Largest radius in the system — no pills. */
+  --container-max: 1200px; /* Max content width on wide screens (PRD: 1120–1240). */
+  --measure: 68ch; /* Max width for running text blocks. */
+  --header-height: 72px; /* Site header height desktop; 64px below 768px. */
+  --tap-target: 44px; /* Minimum interactive height/width on touch. */
+  --font-sans: Geist, "Helvetica Neue", Arial, system-ui, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --text-display: 600 72px/76px var(--font-sans); /* Home hero H1 only. Mobile: 44/48. */
+  --text-h1: 600 56px/60px var(--font-sans); /* Page titles (service, case study, about). Mobile: 36/40. */
+  --text-h2: 600 40px/46px var(--font-sans); /* Section titles. Mobile: 28/34. */
+  --text-h3: 600 28px/34px var(--font-sans); /* Card titles at large size, sub-sections. Mobile: 22/28. */
+  --text-h4: 600 20px/28px var(--font-sans); /* Project card titles, FAQ questions, form group titles. */
+  --text-lead: 400 20px/30px var(--font-sans); /* Intro paragraph under page/section titles; max 60ch. Mobile: 18/28. */
+  --text-body: 400 16px/26px var(--font-sans); /* Default running copy; max 68ch. */
+  --text-body-sm: 400 14px/22px var(--font-sans); /* Card summaries, helper text, footnotes. Minimum size for content copy. */
+  --text-button: 500 15px/20px var(--font-sans); /* Buttons and nav links. */
+  --text-eyebrow: 500 12px/16px var(--font-mono); /* Section labels, process-stage numbers, figure numbers. Set UPPERCASE in CSS. */
+  --text-meta: 400 13px/20px var(--font-mono); /* Project type / year / role metadata, tags, diagram labels (never smaller than 12px). */
+  --text-metric: 500 48px/52px var(--font-mono); /* Verified figures in Metric cards. Mobile: 36/40. */
+}
+.display {
+  font-family: var(--font-sans);
+  font-size: 72px;
+  line-height: 76px;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+}
+.h1 {
+  font-family: var(--font-sans);
+  font-size: 56px;
+  line-height: 60px;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+.h2 {
+  font-family: var(--font-sans);
+  font-size: 40px;
+  line-height: 46px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+.h3 {
+  font-family: var(--font-sans);
+  font-size: 28px;
+  line-height: 34px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+.h4 {
+  font-family: var(--font-sans);
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.lead {
+  font-family: var(--font-sans);
+  font-size: 20px;
+  line-height: 30px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 26px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body-sm {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 22px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.button {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 500;
+  letter-spacing: -0.005em;
+}
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+}
+.meta {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 20px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.metric {
+  font-family: var(--font-mono);
+  font-size: 48px;
+  line-height: 52px;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+}

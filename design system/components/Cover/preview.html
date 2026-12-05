@@ -1,0 +1,53 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>eaSKy Technology Studio</title>
+<style>
+  html, body { margin:0; height:100%; }
+  body { background:var(--surface); color:var(--ink); font-family:var(--font-sans); overflow:hidden; }
+  .cover { position:relative; width:960px; height:288px; overflow:hidden; }
+  .art { position:absolute; top:0; left:480px; width:480px; height:288px; overflow:hidden; }
+  .art svg { display:block; }
+  .deep { fill:var(--ink); }
+  .brand { fill:var(--signal); }
+  .tint { fill:var(--surface-tint); }
+  .blk { rx:var(--radius-lg); }
+  .wire { stroke:var(--line-strong); stroke-width:1; fill:none; }
+  .node { fill:var(--surface-raised); stroke:var(--line-strong); stroke-width:1; rx:var(--radius-sm); }
+  .node.on { fill:var(--signal); stroke:var(--surface); stroke-width:2; }
+  .node.ink { fill:var(--surface); stroke:var(--ink); }
+  .words { position:absolute; left:var(--space-6); bottom:var(--space-6); max-width:440px; }
+  .logo { display:block; height:96px; width:auto; object-fit:contain; }
+  .tag { margin:var(--space-3) 0 0 2px; font-size:14px; line-height:20px; color:var(--ink-muted); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 288" width="480" height="288">
+<!--
+  blocks      ink 160×272 slab bled off the top · signal 160×160 · surface-tint 160×224 bleeding off the right edge — ≈40% of 960×288; radius-lg corners
+  arrangement one tall graphite slab with two satellites, bottoms aligned space-6 above the edge, space-4 gutters
+  pattern     literal motif — the "five-stage delivery machine": five radius-sm square nodes on one line-strong connector, from "Consistent visual grammar: one family of lines, nodes, labels"; the third (Design) node is signal
+  scales      sides in space-5/space-6 multiples; gutters space-4; node 24 (= space-5) at a 96 (= space-9) pitch; corners radius-lg / radius-sm
+-->
+<rect class="deep blk" x="16" y="-16" width="160" height="272" rx="12"/>
+<rect class="brand blk" x="192" y="96" width="160" height="160" rx="12"/>
+<rect class="tint blk" x="368" y="32" width="160" height="224" rx="12"/>
+<line class="wire" x1="0" y1="64" x2="480" y2="64"/>
+<rect class="node" x="36" y="52" width="24" height="24" rx="4"/>
+<rect class="node" x="132" y="52" width="24" height="24" rx="4"/>
+<rect class="node on" x="228" y="52" width="24" height="24" rx="4"/>
+<rect class="node ink" x="324" y="52" width="24" height="24" rx="4"/>
+<rect class="node ink" x="420" y="52" width="24" height="24" rx="4"/>
+</svg>
+</div>
+<div class="words">
+<h1 style="margin:0"><img class="logo" src="../../assets/easky-logo-transparent.png" alt="eaSKy Technology Studio"></h1>
+<p class="tag">Clear thinking. Thoughtful design. Websites built to work.</p>
+</div>
+</div>
+</body>
+</html>
