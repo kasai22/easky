@@ -92,7 +92,9 @@ export const projects: Project[] = [
       headline: "Strategic Hotel Advisory, Delivered First.",
       nav: ["Home", "Services", "About", "Contact"],
     },
-    screenshots: [],
+    screenshots: [
+      { src: "/work/hotelfirst/home.webp", alt: "HotelFirst homepage hero with the headline “Strategic Hotel Advisory, Delivered First.” and a Request Consultation button", width: 1440, height: 900, caption: "Homepage · hotelfirst.one" },
+    ],
     featured: true,
     published: true,
     permissionStatus: "needs-approval",
@@ -100,9 +102,8 @@ export const projects: Project[] = [
     editorialNotes: [
       "Confirm project year (site footer shows © 2025) and whether this was a paid client engagement — if so, change relationship to 'client-project'.",
       "Confirm HotelFirst is happy to be named and linked.",
-      "Add approved screenshots to /public/work/hotelfirst/.",
     ],
-    related: ["reality-3d", "gitam-marketplace"],
+    related: ["talent833", "reality-3d"],
     order: 1,
   },
 
@@ -182,7 +183,9 @@ export const projects: Project[] = [
       headline: "Manufacturing, reimagined.",
       nav: ["Shop", "Custom Print", "Materials", "Solutions", "How It Works"],
     },
-    screenshots: [],
+    screenshots: [
+      { src: "/work/reality-3d/home.webp", alt: "Reality 3D homepage hero reading “Manufacturing, reimagined.” beside a layered 3D-print illustration", width: 1440, height: 900, caption: "Homepage · reality3d.in" },
+    ],
     featured: true,
     published: true,
     permissionStatus: "needs-approval",
@@ -269,7 +272,9 @@ export const projects: Project[] = [
       headline: "Got something to pass on?",
       nav: ["Marketplace", "Free items", "Sell an item", "Community", "Safe meetups"],
     },
-    screenshots: [],
+    screenshots: [
+      { src: "/work/gitam-marketplace/home.webp", alt: "Gitam Marketplace homepage with search, category navigation, a “Pass it on to someone on your campus” hero and a free-items panel", width: 1440, height: 900, caption: "Homepage · gitam-marketplace.in" },
+    ],
     featured: true,
     published: true,
     permissionStatus: "needs-approval",
@@ -280,6 +285,81 @@ export const projects: Project[] = [
     ],
     related: ["reality-3d", "hotelfirst"],
     order: 3,
+  },
+
+  /* ------------------------------------------------------------------ */
+  {
+    slug: "talent833",
+    title: "Talent833 Partners",
+    summary:
+      "A business website for an HR services firm — corporate training, capability building and executive & bulk hiring presented as four clear service paths, each leading to a direct conversation.",
+    category: "business-websites",
+    projectType: "Business website",
+    relationship: "client-project",
+    attribution: "Client project · Website design & development",
+    role: "Designer & developer",
+    organisation: "Talent833 Partners",
+    year: "2026",
+    services: ["Web Design", "Web Development"],
+    technologies: ["Next.js"],
+    liveUrl: "https://talent833.com/",
+    overview:
+      "Talent833 Partners is an HR services firm offering corporate training, fractional learning & development, capability building and executive and bulk hiring. The website introduces the firm, organises its services into clear paths and connects visitors directly by WhatsApp, phone or email.",
+    context:
+      "The firm serves organisations that want to build capability and hire high-impact talent, across cities including Vizag, Hyderabad, Kolkata, Chennai, Bengaluru, Mumbai and Bhubaneswar. Its offer spans short training interventions, year-long learning partnerships and hiring at every level.",
+    problem:
+      "Present a broad mix of training and hiring services without overwhelming the visitor, and make starting a conversation immediate.",
+    objectives: [
+      "Group the services into a small number of clearly named paths.",
+      "Show the firm's learn – build – hire approach at a glance.",
+      "Keep WhatsApp, phone and email contact one tap away on every page.",
+    ],
+    audience: [
+      { name: "HR & L&D leaders", need: "Training and capability programmes matched to their sector." },
+      { name: "Hiring managers", need: "A partner for leadership roles and high-volume hiring." },
+      { name: "Small to mid-size companies", need: "Fractional HR and L&D support without a full in-house team." },
+    ],
+    informationArchitecture: [
+      { label: "Home", children: ["Service hero", "What we do", "Who we are", "Contact CTA"] },
+      { label: "About" },
+      { label: "Services", children: ["Corporate Training", "Fractional Learning & Development", "Capability Building", "Hiring"] },
+      { label: "Capability Building", children: ["Service", "Retail", "Healthcare", "Hospitality", "Communication", "Campus-to-Corporate"] },
+      { label: "Hiring", children: ["Executive Hiring", "Bulk Hiring"] },
+      { label: "Contact" },
+    ],
+    features: [
+      { title: "Service-led hero", description: "Four service cards — training, fractional L&D, capability building and hiring — arranged around the brand mark, each linking to its own page." },
+      { title: "Structured services menu", description: "Six sector-specific capability programmes and two hiring tracks organised under a single Services menu." },
+      { title: "Learn · Build · Hire", description: "A three-part summary of how the firm works, from experiential programmes to long-term partnerships and hiring." },
+      { title: "Direct contact", description: "A persistent WhatsApp button alongside phone and email in the header, closing CTA and footer." },
+    ],
+    contribution: [
+      "Designed and developed the responsive website.",
+      "Implemented the build with Next.js.",
+    ],
+    outcomes: [
+      {
+        label: "Delivery status",
+        value: "Live",
+        detail: "The website is publicly available at talent833.com.",
+        source: "Public website",
+        kind: "delivery-status",
+      },
+    ],
+    cover: { layout: "talent", headline: "Turning people potential into business performance.", nav: ["Home", "About", "Services", "Contact"] },
+    screenshots: [
+      { src: "/work/talent833/home.webp", alt: "Talent833 homepage with a dark globe hero, the Talent833 HR Services logo and cards for corporate training, fractional L&D, capability building and hiring", width: 1440, height: 900, caption: "Homepage · talent833.com" },
+    ],
+    featured: false,
+    published: true,
+    permissionStatus: "needs-approval",
+    verification: "portfolio-sourced",
+    editorialNotes: [
+      "Confirm role, relationship (client project vs. independent) and year (site footer shows © 2026).",
+      "Confirm Talent833 Partners is happy to be named and linked.",
+    ],
+    related: ["hotelfirst", "gitam-marketplace"],
+    order: 4,
   },
 
   /* ------------------------------------------------------------------ */
@@ -393,7 +473,13 @@ export const projects: Project[] = [
       "Modelling the system around vehicles first was the wrong starting point. Listening to how managers actually describe their day — in trips — reshaped the entire structure, and the product is simpler for it.",
     deliverables: ["UX research", "Personas", "Workflow mapping", "User flows", "Wireframes", "Dashboard UX", "High-fidelity UI", "Design system"],
     cover: { layout: "dashboard", headline: "Fleet & Trip Management", nav: ["Dashboard", "Trips", "Vehicles", "Drivers", "Reports"] },
-    screenshots: [],
+    screenshots: [
+      { src: "/work/kudra/dashboard.webp", alt: "Kudra fleet operations dashboard with halt, in-transit, inactive and total vehicle counts above a live map of vehicles", width: 1917, height: 1020, caption: "Live fleet operations dashboard" },
+      { src: "/work/kudra/live-tracking.webp", alt: "Kudra live trip tracking screen with the route on a map and a halt-point timeline", width: 1918, height: 1026, caption: "Live trip tracking with halt-point timeline" },
+      { src: "/work/kudra/fleet-management.webp", alt: "Kudra vehicle registry listing vehicles with their operational status", width: 1918, height: 1025, caption: "Structured vehicle registry with operational status" },
+      { src: "/work/kudra/vehicle-reports.webp", alt: "Kudra per-vehicle analytics and utilisation report", width: 1918, height: 1031, caption: "Per-vehicle analytics and utilisation reporting" },
+      { src: "/work/kudra/add-device.webp", alt: "Kudra form for registering a vehicle and its GPS tracking device", width: 1918, height: 1026, caption: "Registering a vehicle and its GPS tracking device" },
+    ],
     featured: false,
     published: true,
     permissionStatus: "needs-approval",
@@ -401,9 +487,10 @@ export const projects: Project[] = [
     editorialNotes: [
       "Confirm ONDL permits publication.",
       "Document how the 20% / 30% figures were measured (definition, period, source) or remove them.",
+      "Screenshots come from the founder's portfolio case study and show the client name and vehicle registration numbers — confirm they are cleared for publication.",
     ],
-    related: ["hindustan-shipyard", "onliest-rex"],
-    order: 4,
+    related: ["hindustan-shipyard", "founder-portfolio"],
+    order: 5,
   },
 
   /* ------------------------------------------------------------------ */
@@ -420,6 +507,7 @@ export const projects: Project[] = [
     organisation: "Sweya Infotech, for Hindustan Shipyard Ltd.",
     year: "2024",
     services: ["UX Research", "Web Design"],
+    liveUrl: "https://hslvizag.in/en/",
     overview:
       "Hindustan Shipyard Limited builds and repairs ships for the Indian Navy and commercial fleets. The redesign brought five disconnected public modules into one portal with a shared navigation, component set and accessibility baseline.",
     context:
@@ -488,95 +576,15 @@ export const projects: Project[] = [
     reflection: "Reframing the brief from 'redesign the website' to 'show people where they stand' made every module decision easier to make and to defend.",
     deliverables: ["Stakeholder research", "Empathy & journey maps", "Information architecture", "Wireframes", "Visual design", "Prototype", "Design system"],
     cover: { layout: "portal", headline: "Unified Public Sector Portal", nav: ["Careers", "Tenders", "Vendors", "Vigilance", "About"] },
-    screenshots: [],
+    screenshots: [
+      { src: "/work/hindustan-shipyard/home.webp", alt: "Hindustan Shipyard Limited homepage with the HSL logo, main navigation and a hero image of the diving support vessel INS Nistar", width: 1416, height: 840, caption: "Homepage · hslvizag.in" },
+    ],
     featured: false,
     published: true,
     permissionStatus: "needs-approval",
     verification: "portfolio-sourced",
     editorialNotes: ["Confirm Sweya Infotech / HSL permit publication of this case study."],
-    related: ["kudra", "onliest-rex"],
-    order: 5,
-  },
-
-  /* ------------------------------------------------------------------ */
-  {
-    slug: "onliest-rex",
-    title: "Onliest REX",
-    summary:
-      "UX for an AI recommendation engine in a luxury fashion platform — four entry paths, explainable match scores and explicit AI response states so recommendations stay trustworthy.",
-    category: "product-design",
-    projectType: "AI web application",
-    relationship: "professional-contribution",
-    attribution: "Delivered at Onliest · Product design contribution",
-    role: "UX Designer",
-    organisation: "Onliest",
-    year: "2026",
-    services: ["Product Design"],
-    technologies: ["Figma", "Notion", "Jira"],
-    overview:
-      "REX is the AI recommendation and product-intelligence layer of Onliest, a luxury fashion platform focused on sarees and blouses. It helps customers discover designs that suit their occasion, preferences and budget through chat, a guided wizard, inspiration uploads or curated collections.",
-    context:
-      "Customers struggle to judge what suits their body, skin tone, occasion or budget, and generic recommenders ignore that a saree, blouse and jewellery follow different fit and drape rules. The AI must never invent availability, price or delivery dates — bridal timing is non-negotiable.",
-    problem: "Design a recommendation experience people can trust: explain why something is recommended, ask when unsure, and never make claims the business cannot keep.",
-    objectives: [
-      "Offer several ways in, not a single search bar.",
-      "Explain every recommendation with a visible match breakdown.",
-      "Define behaviour for loading, empty, low-confidence, no-result and error states.",
-      "Keep weights, thresholds and prompts configurable by admins rather than hard-coded.",
-    ],
-    informationArchitecture: [
-      { label: "Conversational stylist", children: ["Text", "Voice", "Image"] },
-      { label: "Guided design wizard", children: ["14 steps: fabric to fasteners"] },
-      { label: "Upload your inspiration", children: ["Up to five images"] },
-      { label: "Curated collections", children: ["Filter by material, occasion, price, colour"] },
-      { label: "Design Studio handoff" },
-    ],
-    workflow: {
-      title: "Recommendation request flow",
-      steps: [
-        { label: "Entry", detail: "Chat, wizard, inspiration upload or collections." },
-        { label: "Orchestrate", detail: "An orchestrator routes the request to specialist agents." },
-        { label: "Discover & score", detail: "Preferences are interpreted and designs scored." },
-        { label: "Guardrail", detail: "Product, price, inventory and delivery claims are validated." },
-        { label: "Display", detail: "Results appear with a match-score breakdown." },
-      ],
-    },
-    approach: [
-      { title: "Requirements ownership", description: "Owned the Business Requirements Document end to end and translated it into conversational, wizard and try-on experiences." },
-      { title: "Explainability", description: "The same match-score panel — confidence, colour harmony, occasion and preference match — appears in both chat and wizard." },
-      { title: "Ask, don't guess", description: "When confidence is low, REX asks a clarifying question instead of presenting a weak answer." },
-      { title: "Course correction", description: "Initially chat-first with the wizard as a fallback; the wizard became a first-class path and the scoring panel was redesigned for both layouts." },
-    ],
-    features: [
-      { title: "Interactive stylist chat", description: "Text or voice conversation about occasion, style and budget." },
-      { title: "Guided design wizard", description: "Fourteen tracked steps with a live preview." },
-      { title: "Inspiration upload", description: "Extracts colour, motif, fabric and embroidery to suggest similar — not copied — designs." },
-      { title: "AI response states", description: "Loading, empty, cold start, low confidence, no result, error and recovery are each designed explicitly." },
-    ],
-    contribution: [
-      "UX design for REX across chat, wizard, inspiration upload and collections.",
-      "Owned the Business Requirements Document and admin governance model.",
-      "Defined AI response and error states and contributed to the design system.",
-    ],
-    teamContext: "Worked alongside the CTO, AI/ML lead, GenAI/RAG lead, fashion curator and security lead. This is a product design contribution, not a web development engagement.",
-    outcomes: [
-      {
-        label: "Status",
-        value: "Pre-launch",
-        detail: "A requirements-driven, pre-launch product. No launch results are claimed.",
-        source: "Founder's portfolio case study",
-        kind: "delivery-status",
-      },
-    ],
-    deliverables: ["Business Requirements Document", "Conversational & wizard UX", "Design system", "Admin governance model"],
-    cover: { layout: "ai-chat", headline: "A personal AI stylist", nav: ["Stylist", "Wizard", "Inspiration", "Collections"] },
-    screenshots: [],
-    featured: false,
-    published: true,
-    permissionStatus: "needs-approval",
-    verification: "portfolio-sourced",
-    editorialNotes: ["Confirm Onliest permits publication of a pre-launch product."],
-    related: ["kudra", "hindustan-shipyard"],
+    related: ["kudra", "hotelfirst"],
     order: 6,
   },
 
@@ -605,7 +613,9 @@ export const projects: Project[] = [
     contribution: ["Designed, built and deployed the site.", "Wrote and structured all case-study content."],
     outcomes: [{ label: "Delivery status", value: "Live", detail: "Publicly available at chsaikomal.site.", source: "Public website", kind: "delivery-status" }],
     cover: { layout: "portfolio", headline: "Product Designer & UX Engineer", nav: ["Work", "About", "Experience", "Contact"] },
-    screenshots: [],
+    screenshots: [
+      { src: "/work/founder-portfolio/home.webp", alt: "Founder portfolio homepage introducing the founder as a product manager for AI and platform products, with project thumbnails", width: 1440, height: 900, caption: "Homepage · chsaikomal.site" },
+    ],
     featured: false,
     published: true,
     permissionStatus: "approved",
@@ -665,30 +675,5 @@ export const projects: Project[] = [
     verification: "pending",
     editorialNotes: ["Neither joltdelivery.in nor www.joltdelivery.in resolved. Confirm domain, role and permission."],
     order: 21,
-  },
-  {
-    slug: "talent833",
-    title: "Talent833 Partners",
-    summary:
-      "Website for an executive hiring and learning-solutions firm. Canonical domain appears to be talent833.com; contribution and permission to be confirmed.",
-    category: "business-websites",
-    projectType: "Service website",
-    relationship: "client-project",
-    attribution: "Relationship to be confirmed",
-    role: "To be confirmed",
-    year: "To be confirmed",
-    services: ["Web Design", "Web Development"],
-    liveUrl: "https://talent833.com/",
-    overview:
-      "Talent833 Partners offers corporate training, capability development and executive and bulk hiring. talent833.com loads; talent83.com did not resolve during review. Draft until the founder confirms ownership, role and permission.",
-    contribution: ["To be confirmed by the founder."],
-    cover: { layout: "talent", headline: "Turning people potential into business performance.", nav: ["Home", "About", "Services", "Contact"] },
-    screenshots: [],
-    featured: false,
-    published: false,
-    permissionStatus: "needs-approval",
-    verification: "pending",
-    editorialNotes: ["PRD §6.3: confirm canonical domain (talent833.com loads; talent83.com does not), role and publish permission."],
-    order: 22,
   },
 ];

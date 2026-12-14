@@ -23,7 +23,7 @@ export function ProjectCover({ project, className, priority = false, sizes = "(m
       </div>
       {shot ? (
         <div className="relative aspect-[16/10]">
-          <Image src={shot.src} alt={shot.alt} fill sizes={sizes} preload={priority} className="object-cover object-top transition-transform duration-700 group-hover:scale-[1.03]" />
+          <Image src={shot.src} alt={shot.alt} fill sizes={sizes} preload={priority} className="object-cover object-left-top transition-transform duration-700 group-hover:scale-[1.03]" />
         </div>
       ) : (
         <div className={cn("relative aspect-[16/10] overflow-hidden transition-transform duration-700 ease-[var(--ease-out-soft)] group-hover:scale-[1.02]", darkUi ? "bg-night" : "bg-white")} aria-hidden="true">
